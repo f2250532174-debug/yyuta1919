@@ -1,0 +1,510 @@
+2026-05-12 03:08:48,509 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:08:48,509 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 03:08:48,510 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:08:48,555 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 03:08:48,556 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 03:08:48,556 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 03:08:48,556 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 03:08:48,557 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 03:08:53,767 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_zh_a_spot_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 03:08:53,769 [ERROR] [Leviathan.DataFeed] [DataFeed] 生产循环遭遇故障: [2026-05-12 03:08:53.769] [WARNING] [ERR-86FA1BED] [NETWORK] 无法获取全市场快照数据
+2026-05-12 03:09:09,260 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_zh_a_spot_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 03:09:09,261 [ERROR] [Leviathan.DataFeed] [DataFeed] 生产循环遭遇故障: [2026-05-12 03:09:09.261] [WARNING] [ERR-FAA65D2D] [NETWORK] 无法获取全市场快照数据
+2026-05-12 03:09:24,107 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_zh_a_spot_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 03:09:24,108 [ERROR] [Leviathan.DataFeed] [DataFeed] 生产循环遭遇故障: [2026-05-12 03:09:24.108] [WARNING] [ERR-8860F918] [NETWORK] 无法获取全市场快照数据
+2026-05-12 03:09:38,994 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_zh_a_spot_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 03:09:38,995 [ERROR] [Leviathan.DataFeed] [DataFeed] 生产循环遭遇故障: [2026-05-12 03:09:38.995] [WARNING] [ERR-781F3601] [NETWORK] 无法获取全市场快照数据
+2026-05-12 03:09:54,246 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_zh_a_spot_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 03:09:54,247 [ERROR] [Leviathan.DataFeed] [DataFeed] 生产循环遭遇故障: [2026-05-12 03:09:54.247] [WARNING] [ERR-68E5A31B] [NETWORK] 无法获取全市场快照数据
+2026-05-12 03:10:09,633 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_zh_a_spot_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 03:10:09,634 [ERROR] [Leviathan.DataFeed] [DataFeed] 生产循环遭遇故障: [2026-05-12 03:10:09.634] [WARNING] [ERR-D3650FBB] [NETWORK] 无法获取全市场快照数据
+2026-05-12 03:10:23,632 [WARNING] [Leviathan.Main] 接收到系统关机信号...
+2026-05-12 03:10:23,633 [INFO] [Leviathan.Main] 开始执行优雅停机流水线...
+2026-05-12 03:10:23,633 [INFO] [Leviathan.EventBus] [Broker] 正在排空事件缓冲区 (Draining)...
+2026-05-12 03:10:23,634 [INFO] [Leviathan.EventBus] [Broker] 系统关闭。统计: 处理=0, 失败=0
+2026-05-12 03:10:23,634 [INFO] [Leviathan.Main] CyberHunter 已安全进入休眠状态。
+2026-05-12 03:35:20,781 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:35:20,781 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 03:35:20,781 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:35:20,787 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 03:35:20,788 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 03:38:19,072 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:38:19,073 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 03:38:19,073 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:38:19,076 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 03:38:19,077 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 03:38:19,081 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:38:19,082 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:38:19,083 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:43:39,943 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:43:39,943 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 03:43:39,943 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:43:39,948 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 03:43:39,948 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 03:43:39,951 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:43:39,953 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:43:39,954 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:43:39,954 [ERROR] [Leviathan.Agents] [Agent] AI API 自检失败: [2026-05-12 03:43:39.954] [ERROR] [ERR-C3CA64DE] [AI_AGENT] LLM 接口连续尝试失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:43:39,955 [WARNING] [Leviathan.Reporter] 未配置有效的 SERVERCHAN_KEY，战报将仅记录在本地日志。
+2026-05-12 03:43:39,955 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 03:43:39,956 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 03:43:39,956 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 03:43:39,956 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 03:43:39,957 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 03:44:26,832 [WARNING] [Leviathan.Main] 接收到系统关机信号...
+2026-05-12 03:44:26,832 [INFO] [Leviathan.Main] 开始执行优雅停机流水线...
+2026-05-12 03:44:26,832 [INFO] [Leviathan.EventBus] [Broker] 正在排空事件缓冲区 (Draining)...
+2026-05-12 03:44:26,833 [INFO] [Leviathan.EventBus] [Broker] 系统关闭。统计: 处理=0, 失败=0
+2026-05-12 03:44:26,833 [INFO] [Leviathan.Main] CyberHunter 已安全进入休眠状态。
+2026-05-12 03:48:08,852 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:48:08,853 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 03:48:08,854 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:48:08,859 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 03:48:08,859 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 03:48:08,862 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:48:08,864 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:48:08,865 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:48:08,865 [ERROR] [Leviathan.Agents] [Agent] AI API 自检失败: [2026-05-12 03:48:08.865] [ERROR] [ERR-F3E7E6CB] [AI_AGENT] LLM 接口连续尝试失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:48:08,868 [WARNING] [Leviathan.Reporter] 未配置有效的 SERVERCHAN_KEY，战报将仅记录在本地日志。
+2026-05-12 03:48:08,870 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:48:08,871 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:48:08,873 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:48:08,873 [ERROR] [Leviathan.Agents] [Agent] AI API 自检失败: [2026-05-12 03:48:08.873] [ERROR] [ERR-F45163AC] [AI_AGENT] LLM 接口连续尝试失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:48:08,874 [WARNING] [Leviathan.Reporter] 未配置有效的 SERVERCHAN_KEY，战报将仅记录在本地日志。
+2026-05-12 03:48:08,874 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 03:48:08,874 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 03:48:08,874 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 03:48:08,875 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 03:48:08,876 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 03:53:53,232 [WARNING] [Leviathan.Main] 接收到系统关机信号...
+2026-05-12 03:53:53,232 [INFO] [Leviathan.Main] 开始执行优雅停机流水线...
+2026-05-12 03:53:53,232 [INFO] [Leviathan.EventBus] [Broker] 正在排空事件缓冲区 (Draining)...
+2026-05-12 03:53:53,233 [INFO] [Leviathan.EventBus] [Broker] 系统关闭。统计: 处理=0, 失败=0
+2026-05-12 03:53:53,233 [INFO] [Leviathan.Main] CyberHunter 已安全进入休眠状态。
+2026-05-12 03:54:03,340 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:54:03,341 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 03:54:03,341 [INFO] [Leviathan.Main] ========================================
+2026-05-12 03:54:03,345 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 03:54:03,346 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 03:54:03,348 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:54:03,349 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:54:03,351 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:54:03,351 [ERROR] [Leviathan.Agents] [Agent] AI API 自检失败: [2026-05-12 03:54:03.351] [ERROR] [ERR-C1223E9F] [AI_AGENT] LLM 接口连续尝试失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:54:04,814 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 03:54:04,816 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 03:54:04,819 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:54:04,820 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:54:04,821 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:54:04,821 [ERROR] [Leviathan.Agents] [Agent] AI API 自检失败: [2026-05-12 03:54:04.821] [ERROR] [ERR-E3A3E0F1] [AI_AGENT] LLM 接口连续尝试失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 03:54:06,098 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 03:54:06,098 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 03:54:06,099 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 03:54:06,100 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 03:54:06,101 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 03:54:06,101 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 03:54:06,102 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 04:02:23,233 [WARNING] [Leviathan.Main] 接收到系统关机信号...
+2026-05-12 04:02:23,237 [INFO] [Leviathan.Main] 开始执行优雅停机流水线...
+2026-05-12 04:02:23,239 [INFO] [Leviathan.EventBus] [Broker] 正在排空事件缓冲区 (Draining)...
+2026-05-12 04:02:23,241 [INFO] [Leviathan.EventBus] [Broker] 系统关闭。统计: 处理=0, 失败=0
+2026-05-12 04:02:23,241 [INFO] [Leviathan.Main] CyberHunter 已安全进入休眠状态。
+2026-05-12 04:04:52,893 [INFO] [Leviathan.Main] ========================================
+2026-05-12 04:04:52,893 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 04:04:52,893 [INFO] [Leviathan.Main] ========================================
+2026-05-12 04:04:52,898 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 04:04:52,898 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 04:04:52,901 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:52,903 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:52,904 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:52,904 [ERROR] [Leviathan.Agents] [Agent] AI API 自检失败: [2026-05-12 04:04:52.904] [ERROR] [ERR-A1B9D8B8] [AI_AGENT] LLM 接口连续尝试失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:52,907 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:52,909 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:52,910 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:52,915 [ERROR] [Leviathan.Agents] [Agent] AI API 自检失败: [2026-05-12 04:04:52.914] [ERROR] [ERR-DD9D26ED] [AI_AGENT] LLM 接口连续尝试失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:52,915 [ERROR] [Leviathan.Main] 🚨 AI 神经元无响应，请检查环境变量 ZHIPU_KEY 或网络链路！
+2026-05-12 04:04:54,183 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 04:04:54,184 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 04:04:54,187 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:54,188 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:54,190 [ERROR] [Leviathan.Agents] [Agent] API 调用失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:54,190 [ERROR] [Leviathan.Agents] [Agent] AI API 自检失败: [2026-05-12 04:04:54.190] [ERROR] [ERR-2E8ED274] [AI_AGENT] LLM 接口连续尝试失败: 'ascii' codec can't encode characters in position 7-10: ordinal not in range(128)
+2026-05-12 04:04:55,452 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 04:04:55,454 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 04:04:55,454 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 04:04:55,455 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 04:04:55,455 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 04:04:55,455 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 04:04:55,456 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 04:12:50,192 [WARNING] [Leviathan.Main] 接收到系统关机信号...
+2026-05-12 04:12:50,192 [INFO] [Leviathan.Main] 开始执行优雅停机流水线...
+2026-05-12 04:12:50,192 [INFO] [Leviathan.EventBus] [Broker] 正在排空事件缓冲区 (Draining)...
+2026-05-12 04:12:50,193 [INFO] [Leviathan.EventBus] [Broker] 系统关闭。统计: 处理=0, 失败=0
+2026-05-12 04:12:50,193 [INFO] [Leviathan.Main] CyberHunter 已安全进入休眠状态。
+2026-05-12 04:19:01,071 [INFO] [Leviathan.Main] ========================================
+2026-05-12 04:19:01,072 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 04:19:01,072 [INFO] [Leviathan.Main] ========================================
+2026-05-12 04:19:01,076 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 04:19:01,076 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 04:19:01,128 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-12 04:19:01,129 [WARNING] [Leviathan.Agents] [Agent] 神经元连接抖动 (尝试 1): Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:02,166 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-12 04:19:02,168 [WARNING] [Leviathan.Agents] [Agent] 神经元连接抖动 (尝试 2): Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:04,204 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-12 04:19:04,206 [WARNING] [Leviathan.Agents] [Agent] 神经元连接抖动 (尝试 3): Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:04,206 [ERROR] [Leviathan.Agents] ❌ [Agent] API 彻底失效，请检查网络或 Key: Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:04,243 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-12 04:19:04,244 [WARNING] [Leviathan.Agents] [Agent] 神经元连接抖动 (尝试 1): Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:05,360 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-12 04:19:05,361 [WARNING] [Leviathan.Agents] [Agent] 神经元连接抖动 (尝试 2): Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:07,514 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-12 04:19:07,516 [WARNING] [Leviathan.Agents] [Agent] 神经元连接抖动 (尝试 3): Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:07,516 [ERROR] [Leviathan.Agents] ❌ [Agent] API 彻底失效，请检查网络或 Key: Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:07,516 [ERROR] [Leviathan.Main] 🚨 AI 神经元无响应，请检查环境变量 ZHIPU_KEY 或网络链路！
+2026-05-12 04:19:07,516 [ERROR] [Leviathan.Main] 🚨 AI 神经元检测到离线状态，建议检查 agents/committee.py 的编码设置。
+2026-05-12 04:19:07,560 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-12 04:19:07,561 [WARNING] [Leviathan.Agents] [Agent] 神经元连接抖动 (尝试 1): Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:08,603 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-12 04:19:08,604 [WARNING] [Leviathan.Agents] [Agent] 神经元连接抖动 (尝试 2): Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:10,638 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-12 04:19:10,643 [WARNING] [Leviathan.Agents] [Agent] 神经元连接抖动 (尝试 3): Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:10,644 [ERROR] [Leviathan.Agents] ❌ [Agent] API 彻底失效，请检查网络或 Key: Error code: 401, with error text {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-05-12 04:19:12,054 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 04:19:12,055 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 04:19:12,056 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 04:19:12,056 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 04:19:12,056 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 04:19:12,056 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 04:19:12,057 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 04:22:13,771 [WARNING] [Leviathan.Main] 接收到系统关机信号...
+2026-05-12 04:22:13,771 [INFO] [Leviathan.Main] 开始执行优雅停机流水线...
+2026-05-12 04:22:13,772 [INFO] [Leviathan.EventBus] [Broker] 正在排空事件缓冲区 (Draining)...
+2026-05-12 04:22:13,772 [INFO] [Leviathan.EventBus] [Broker] 系统关闭。统计: 处理=0, 失败=0
+2026-05-12 04:22:13,772 [INFO] [Leviathan.Main] CyberHunter 已安全进入休眠状态。
+2026-05-12 04:27:16,711 [INFO] [Leviathan.Main] ========================================
+2026-05-12 04:27:16,712 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 04:27:16,712 [INFO] [Leviathan.Main] ========================================
+2026-05-12 04:27:16,716 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 04:27:16,716 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 04:27:17,194 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 04:27:17,614 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 04:27:18,075 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 04:27:19,389 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 04:27:19,390 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 04:27:19,392 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 04:27:19,392 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 04:27:19,392 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 04:27:19,393 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 04:27:19,394 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 04:29:40,672 [WARNING] [Leviathan.Main] 接收到系统关机信号...
+2026-05-12 04:29:40,672 [INFO] [Leviathan.Main] 开始执行优雅停机流水线...
+2026-05-12 04:29:40,672 [INFO] [Leviathan.EventBus] [Broker] 正在排空事件缓冲区 (Draining)...
+2026-05-12 04:29:40,673 [INFO] [Leviathan.EventBus] [Broker] 系统关闭。统计: 处理=0, 失败=0
+2026-05-12 04:29:40,673 [INFO] [Leviathan.Main] CyberHunter 已安全进入休眠状态。
+2026-05-12 04:29:54,976 [INFO] [Leviathan.Main] ========================================
+2026-05-12 04:29:54,977 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 04:29:54,977 [INFO] [Leviathan.Main] ========================================
+2026-05-12 04:29:54,980 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 04:29:54,980 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 04:29:55,634 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 04:29:56,238 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 04:29:56,853 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 04:29:58,251 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 04:29:58,252 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 04:29:58,252 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 04:29:58,253 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 04:29:58,253 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 04:29:58,253 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 04:29:58,253 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 04:45:04,293 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 04:45:04,293 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 05:00:09,403 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 05:00:09,403 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 05:15:14,364 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 05:15:14,365 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 05:30:19,406 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 05:30:19,407 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 05:45:25,100 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 05:45:25,100 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 06:00:30,706 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 06:00:30,707 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 06:15:36,214 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 06:15:36,215 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 06:30:41,309 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 06:30:41,310 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 06:45:46,468 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 06:45:46,469 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 07:00:52,743 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 07:00:52,743 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 07:15:58,067 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 07:15:58,067 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 07:31:03,041 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 07:31:03,041 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 07:46:08,863 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 07:46:08,864 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 08:01:13,656 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 08:01:13,656 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 08:16:19,069 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 08:16:19,069 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 08:31:24,465 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 08:31:24,465 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 08:46:30,326 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 08:46:30,326 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 09:01:35,909 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 09:01:35,910 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 09:16:41,200 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 09:16:41,201 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 09:31:47,048 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 09:31:47,048 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 09:46:53,565 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 09:46:53,565 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 10:00:14,392 [INFO] [Leviathan.Main] ========================================
+2026-05-12 10:00:14,392 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 10:00:14,392 [INFO] [Leviathan.Main] ========================================
+2026-05-12 10:00:14,397 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 10:00:14,397 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 10:00:15,701 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 10:00:18,512 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 10:00:19,776 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 10:00:20,941 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 10:00:20,942 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 10:00:20,943 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 10:00:20,944 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 10:00:20,944 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 10:00:20,944 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 10:00:20,945 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 10:01:58,891 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 10:01:58,892 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 10:04:07,540 [WARNING] [Leviathan.Main] 接收到系统关机信号...
+2026-05-12 10:04:07,540 [INFO] [Leviathan.Main] 开始执行优雅停机流水线...
+2026-05-12 10:04:07,541 [INFO] [Leviathan.EventBus] [Broker] 正在排空事件缓冲区 (Draining)...
+2026-05-12 10:04:07,541 [INFO] [Leviathan.EventBus] [Broker] 系统关闭。统计: 处理=0, 失败=0
+2026-05-12 10:04:07,541 [INFO] [Leviathan.Main] CyberHunter 已安全进入休眠状态。
+2026-05-12 10:17:05,499 [ERROR] [Leviathan.DataFeed] [DataFeed] 板块水床计算异常: '成交额'
+2026-05-12 10:17:05,499 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 10:25:52,042 [INFO] [Leviathan.Main] ========================================
+2026-05-12 10:25:52,043 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 10:25:52,043 [INFO] [Leviathan.Main] ========================================
+2026-05-12 10:25:52,047 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 10:25:52,048 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 10:25:59,286 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 10:26:00,180 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 10:26:01,090 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 10:26:02,297 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 10:26:02,299 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 10:26:02,300 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 10:26:02,300 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 10:26:02,300 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 10:26:02,301 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 10:26:02,302 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 10:32:10,665 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 10:32:10,665 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 10:47:23,701 [ERROR] [Leviathan.DataFeed] [DataFeed] 板块水床计算异常: '成交额'
+2026-05-12 10:47:23,702 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 10:54:12,110 [WARNING] [Leviathan.Main] 接收到系统关机信号...
+2026-05-12 10:54:12,111 [INFO] [Leviathan.Main] 开始执行优雅停机流水线...
+2026-05-12 10:54:12,111 [INFO] [Leviathan.EventBus] [Broker] 正在排空事件缓冲区 (Draining)...
+2026-05-12 10:54:12,112 [INFO] [Leviathan.EventBus] [Broker] 系统关闭。统计: 处理=0, 失败=0
+2026-05-12 10:54:12,112 [INFO] [Leviathan.Main] CyberHunter 已安全进入休眠状态。
+2026-05-12 11:02:29,604 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 11:02:29,604 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 11:17:34,365 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 11:17:34,366 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 11:32:40,135 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 11:32:40,136 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 11:36:39,560 [INFO] [Leviathan.Main] ========================================
+2026-05-12 11:36:39,560 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 11:36:39,561 [INFO] [Leviathan.Main] ========================================
+2026-05-12 11:36:39,568 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 11:36:39,568 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 11:36:41,485 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 11:36:42,793 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 11:36:42,795 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 11:36:43,913 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 11:36:43,915 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 11:36:43,916 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 11:36:43,916 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 11:36:43,916 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 11:36:43,916 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 11:36:43,917 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 11:36:43,918 [INFO] [Leviathan.Main] 🧬 [主控] 基因进化生物钟已挂载，等待收盘 15:30 触发。
+2026-05-12 11:36:51,575 [WARNING] [Leviathan.DataFeed] 💥 [DataFeed] 路由 EASTMONEY 崩溃 (('Connection aborted.', RemoteDisconnected('Remote)，切换备用通道...
+2026-05-12 11:36:51,575 [WARNING] [Leviathan.DataFeed] 💥 [DataFeed] 路由 TENCENT 崩溃 (module 'akshare' has no attribute 'stock_zh_a_spot)，切换备用通道...
+2026-05-12 11:37:10,727 [WARNING] [Leviathan.DataFeed] [DataFeed] 板块水床探测异常: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 11:37:10,756 [ERROR] [Leviathan.MathEngine] [Math] 矩阵计算致命故障: '量比'
+2026-05-12 11:37:10,756 [ERROR] [Leviathan.Main] [Controller] 矩阵处理异常: [2026-05-12 11:37:10.756] [ERROR] [ERR-EFFFD29B] [QUANT_MATH] 全市场矩阵运算失败: '量比'
+2026-05-12 11:39:50,250 [WARNING] [Leviathan.DataFeed] 💥 [DataFeed] 路由 EASTMONEY 崩溃 (('Connection aborted.', RemoteDisconnected('Remote)，切换备用通道...
+2026-05-12 11:39:50,251 [WARNING] [Leviathan.DataFeed] 💥 [DataFeed] 路由 TENCENT 崩溃 (module 'akshare' has no attribute 'stock_zh_a_spot)，切换备用通道...
+2026-05-12 11:40:10,216 [WARNING] [Leviathan.DataFeed] [DataFeed] 板块水床探测异常: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 11:40:10,243 [ERROR] [Leviathan.MathEngine] [Math] 矩阵计算致命故障: '量比'
+2026-05-12 11:40:10,244 [ERROR] [Leviathan.Main] [Controller] 矩阵处理异常: [2026-05-12 11:40:10.244] [ERROR] [ERR-8D709B81] [QUANT_MATH] 全市场矩阵运算失败: '量比'
+2026-05-12 11:41:28,990 [WARNING] [Leviathan.Main] 接收到系统关机信号，正在切断总线...
+2026-05-12 11:41:28,991 [INFO] [Leviathan.Main] 开始执行优雅停机流水线...
+2026-05-12 11:41:28,991 [INFO] [Leviathan.EventBus] [Broker] 正在排空事件缓冲区 (Draining)...
+2026-05-12 11:41:28,992 [INFO] [Leviathan.EventBus] [Broker] 系统关闭。统计: 处理=2, 失败=0
+2026-05-12 11:41:28,992 [INFO] [Leviathan.Main] CyberHunter 已安全进入休眠状态。
+2026-05-12 11:47:45,482 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 11:47:45,483 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 12:02:50,905 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 12:02:50,905 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 12:17:56,761 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 12:17:56,762 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 12:33:01,775 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 12:33:01,775 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 12:48:07,120 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 12:48:07,121 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 13:03:13,146 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 13:03:13,147 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 13:18:18,623 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 13:18:18,624 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 13:33:26,378 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 13:33:26,378 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 13:48:32,064 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 13:48:32,065 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 14:03:38,224 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 14:03:38,225 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 14:18:45,427 [ERROR] [Leviathan.DataFeed] [DataFeed] 板块水床计算异常: '成交额'
+2026-05-12 14:18:45,427 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 14:33:50,847 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 14:33:50,849 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 14:48:56,783 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 14:48:56,784 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 15:04:02,010 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 15:04:02,011 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 15:19:07,615 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 15:19:07,615 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 15:34:13,072 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 15:34:13,072 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 15:49:17,940 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 15:49:17,941 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 16:04:23,596 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 16:04:23,597 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 16:19:29,598 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 16:19:29,599 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 16:34:34,593 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 16:34:34,594 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 16:49:39,751 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 16:49:39,752 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 17:04:44,796 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 17:04:44,796 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 17:19:50,728 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 17:19:50,729 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 17:34:55,981 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 17:34:55,981 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 17:50:01,814 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 17:50:01,814 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 18:05:07,265 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 18:05:07,265 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 18:20:12,385 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 18:20:12,385 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 18:35:17,846 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 18:35:17,847 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 18:50:22,728 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 18:50:22,729 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 19:05:28,263 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 19:05:28,264 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 19:20:33,063 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 19:20:33,064 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 19:35:38,306 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 19:35:38,307 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 19:50:44,201 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 19:50:44,202 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 20:05:48,930 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 20:05:48,930 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 20:20:53,845 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 20:20:53,845 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 20:35:59,355 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 20:35:59,356 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 20:51:04,390 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 20:51:04,391 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 21:06:09,607 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 21:06:09,607 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 21:21:15,006 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 21:21:15,006 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 21:36:19,818 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 21:36:19,819 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 21:51:24,950 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 21:51:24,951 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 22:06:29,966 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 22:06:29,966 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 22:21:35,785 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 22:21:35,785 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 22:36:41,292 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 22:36:41,292 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 22:51:46,851 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 22:51:46,852 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 23:06:52,005 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 23:06:52,006 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知

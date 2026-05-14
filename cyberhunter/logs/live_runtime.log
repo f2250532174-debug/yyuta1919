@@ -1,0 +1,238 @@
+nohup: ignoring input
+2026-05-12 04:29:54,976 [INFO] [Leviathan.Main] ========================================
+2026-05-12 04:29:54,977 [INFO] [Leviathan.Main] 🔥 CyberHunter 3.0 Leviathan 点火程序启动
+2026-05-12 04:29:54,977 [INFO] [Leviathan.Main] ========================================
+2026-05-12 04:29:54,980 [INFO] [Leviathan.Database] [DB] 异步数据库初始化成功: /root/cyberhunter/data/cyber_hunter_leviathan.db
+2026-05-12 04:29:54,980 [INFO] [Leviathan.Main] 🛡️ 启动系统全链路体检...
+2026-05-12 04:29:55,634 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 04:29:56,238 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 04:29:56,853 [INFO] [httpx] HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-05-12 04:29:58,251 [INFO] [httpx] HTTP Request: POST https://sctapi.ftqq.com/SCT347889Tq8GT5XhEfJOQXVsghf4bXdFW.send "HTTP/1.1 200 OK"
+2026-05-12 04:29:58,252 [INFO] [Leviathan.Reporter] ✅ 极速战报成功送达: 🛡️ CyberHunter 3.0 全链路体检报告
+2026-05-12 04:29:58,252 [INFO] [Leviathan.Main] ✅ 系统体检报告已发送至您的移动端。
+2026-05-12 04:29:58,253 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: MARKET.TICK -> on_market_tick
+2026-05-12 04:29:58,253 [INFO] [Leviathan.EventBus] [Broker] 订阅成功: QUANT.SIGNAL_TRIGGER -> on_signal_trigger
+2026-05-12 04:29:58,253 [INFO] [Leviathan.EventBus] [Broker] 赛博总线启动成功，双工引擎就绪。
+2026-05-12 04:29:58,253 [INFO] [Leviathan.DataFeed] [DataFeed] 异步数据泵浦已启动，正在监听全市场...
+2026-05-12 04:45:04,293 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 04:45:04,293 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 05:00:09,403 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 05:00:09,403 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 05:15:14,364 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 05:15:14,365 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 05:30:19,406 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 05:30:19,407 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 05:45:25,100 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 05:45:25,100 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 06:00:30,706 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 06:00:30,707 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 06:15:36,214 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 06:15:36,215 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 06:30:41,309 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 06:30:41,310 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 06:45:46,468 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 06:45:46,469 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 07:00:52,743 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 07:00:52,743 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 07:15:58,067 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 07:15:58,067 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 07:31:03,041 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 07:31:03,041 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 07:46:08,863 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 07:46:08,864 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 08:01:13,656 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 08:01:13,656 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 08:16:19,069 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 08:16:19,069 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 08:31:24,465 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 08:31:24,465 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 08:46:30,326 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 08:46:30,326 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 09:01:35,909 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 09:01:35,910 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 09:16:41,200 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 09:16:41,201 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 09:31:47,048 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 09:31:47,048 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+  0%|          | 0/4 [00:00<?, ?it/s]                                     2026-05-12 09:46:53,565 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 09:46:53,565 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 10:01:58,891 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 10:01:58,892 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:01<00:04,  1.38s/it] 50%|█████     | 2/4 [00:02<00:02,  1.39s/it] 75%|███████▌  | 3/4 [00:04<00:01,  1.50s/it]100%|██████████| 4/4 [00:06<00:00,  1.60s/it]                                             2026-05-12 10:17:05,499 [ERROR] [Leviathan.DataFeed] [DataFeed] 板块水床计算异常: '成交额'
+2026-05-12 10:17:05,499 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 10:32:10,665 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 10:32:10,665 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:03<00:11,  3.74s/it] 50%|█████     | 2/4 [00:05<00:04,  2.31s/it] 75%|███████▌  | 3/4 [00:09<00:03,  3.24s/it]100%|██████████| 4/4 [00:10<00:00,  2.46s/it]                                             2026-05-12 10:47:23,701 [ERROR] [Leviathan.DataFeed] [DataFeed] 板块水床计算异常: '成交额'
+2026-05-12 10:47:23,702 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 11:02:29,604 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 11:02:29,604 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 11:17:34,365 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 11:17:34,366 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 11:32:40,135 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 11:32:40,136 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 11:47:45,482 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 11:47:45,483 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 12:02:50,905 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 12:02:50,905 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 12:17:56,761 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 12:17:56,762 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 12:33:01,775 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 12:33:01,775 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 12:48:07,120 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 12:48:07,121 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 13:03:13,146 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 13:03:13,147 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 13:18:18,623 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 13:18:18,624 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+  0%|          | 0/4 [00:00<?, ?it/s]                                     2026-05-12 13:33:26,378 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 13:33:26,378 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 13:48:32,064 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 13:48:32,065 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 14:03:38,224 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 14:03:38,225 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:00<00:02,  1.16it/s] 50%|█████     | 2/4 [00:01<00:01,  1.05it/s] 75%|███████▌  | 3/4 [00:02<00:00,  1.05it/s]100%|██████████| 4/4 [00:04<00:00,  1.28s/it]                                             2026-05-12 14:18:45,427 [ERROR] [Leviathan.DataFeed] [DataFeed] 板块水床计算异常: '成交额'
+2026-05-12 14:18:45,427 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 14:33:50,847 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 14:33:50,849 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 14:48:56,783 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 14:48:56,784 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 15:04:02,010 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 15:04:02,011 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 15:19:07,615 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 15:19:07,615 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 15:34:13,072 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 15:34:13,072 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 15:49:17,940 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 15:49:17,941 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 16:04:23,596 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 16:04:23,597 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 16:19:29,598 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 16:19:29,599 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 16:34:34,593 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 16:34:34,594 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 16:49:39,751 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 16:49:39,752 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 17:04:44,796 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 17:04:44,796 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 17:19:50,728 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 17:19:50,729 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 17:34:55,981 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 17:34:55,981 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 17:50:01,814 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 17:50:01,814 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 18:05:07,265 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 18:05:07,265 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 18:20:12,385 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 18:20:12,385 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 18:35:17,846 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 18:35:17,847 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 18:50:22,728 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 18:50:22,729 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 19:05:28,263 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 19:05:28,264 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 19:20:33,063 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 19:20:33,064 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 19:35:38,306 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 19:35:38,307 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 19:50:44,201 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 19:50:44,202 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 20:05:48,930 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 20:05:48,930 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 20:20:53,845 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 20:20:53,845 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 20:35:59,355 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 20:35:59,356 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 20:51:04,390 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 20:51:04,391 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 21:06:09,607 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 21:06:09,607 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 21:21:15,006 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 21:21:15,006 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 21:36:19,818 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 21:36:19,819 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 21:51:24,950 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 21:51:24,951 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 22:06:29,966 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 22:06:29,966 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 22:21:35,785 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 22:21:35,785 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 22:36:41,292 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 22:36:41,292 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 22:51:46,851 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 22:51:46,852 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知
+2026-05-12 23:06:52,005 [ERROR] [Leviathan.DataFeed] [DataFeed] 接口调用异常 stock_board_industry_name_em: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-05-12 23:06:52,006 [INFO] [Leviathan.Main] 🌊 [盘中水床效应]
+当前最强吸筹板块: 未知

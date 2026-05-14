@@ -1,0 +1,15 @@
+# /root/cyberhunter/core/config.py
+import os
+from enum import Enum, unique
+from dataclasses import dataclass, field
+from typing import Dict, Any, List
+
+# ==============================================================================
+# 1. 棰嗗煙鐘舵€佹満鏋氫妇 (Domain Enums)
+# ==============================================================================
+
+@unique
+class OrderStatus(Enum):
+    """
+    璁㈠崟鐢熷懡鍛ㄦ湡鐘舵€佹満 (Order State Machine)
+    瀹氫箟璁㈠崟浠庣敓鎴愬埌缁堢粨鐨勫畬鏁存祦杞
